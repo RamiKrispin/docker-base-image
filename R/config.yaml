@@ -1,0 +1,10 @@
+user_name: rkrispin
+image_label: baser
+r_major: 4
+r_minor: 4
+r_patch: 0
+quarto_ver: "1.8.26"
+python_ver: "3.10"
+venv_name: r-dev
+tag: "0.0.1"
+docker_file: "Dockerfile"
